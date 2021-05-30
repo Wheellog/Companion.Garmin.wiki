@@ -1,0 +1,1 @@
+Here you will find help about settings in Companion.Garmin.(Under Construction)
